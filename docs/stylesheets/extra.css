@@ -1,0 +1,71 @@
+/* Barako Coastal palette */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap");
+
+:root {
+  --tt-espresso: #3B2417;
+  --tt-cream: #F1E4D0;
+  --tt-card: #FBF6EC;
+  --tt-teal: #1F7A72;
+  --tt-gold: #C98A2B;
+  --tt-coral: #D9714E;
+  --tt-muted: #8A6A4A;
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--tt-espresso);
+  --md-primary-fg-color--light: #5a3a28;
+  --md-primary-fg-color--dark: #2a190f;
+  --md-accent-fg-color: var(--tt-teal);
+  --md-default-bg-color: var(--tt-card);
+  --md-typeset-a-color: var(--tt-teal);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: var(--tt-espresso);
+  --md-accent-fg-color: var(--tt-gold);
+  --md-typeset-a-color: var(--tt-gold);
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-header__topic {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+}
+
+.md-typeset h1 { color: var(--tt-espresso); }
+[data-md-color-scheme="slate"] .md-typeset h1 { color: var(--tt-cream); }
+
+/* Required columns, matching the gold cells in Master Vault */
+.tt-required {
+  background: var(--tt-gold);
+  color: var(--tt-espresso);
+  border-radius: 4px;
+  padding: 0 .4em;
+  font-weight: 700;
+  font-size: .8em;
+}
+
+/* Status badges for planned sections */
+.tt-badge {
+  display: inline-block;
+  border-radius: 999px;
+  padding: .1em .7em;
+  font-size: .75em;
+  font-weight: 700;
+  color: #fff;
+  background: var(--tt-teal);
+}
+.tt-badge.planned { background: var(--tt-coral); }
+
+/* Category icon grid */
+.tt-icon { width: 40px; vertical-align: middle; }
+
+.tt-hero img {
+  width: 100%;
+  max-width: 560px;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto 1rem;
+}
