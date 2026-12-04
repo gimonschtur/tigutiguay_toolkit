@@ -12,7 +12,7 @@ flowchart LR
 
 ## 1. Install the app
 
-Open the app link from the organizer, then add it to your home screen:
+Open **[tigu-tiguay.netlify.app](https://tigu-tiguay.netlify.app/)** on the scorekeeper's phone, then add it to your home screen:
 
 === "Android (Chrome)"
 

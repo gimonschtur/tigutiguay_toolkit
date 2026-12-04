@@ -29,7 +29,7 @@ Everything you need to run the Tigu-Tiguay trivia night: the tools, the devices,
 
     Record each team's points and show the leaderboard.
 
-    [:octicons-arrow-right-24: Quick guide](scorekeeper/quick-guide.md)
+    [:octicons-arrow-right-24: Quick guide](scorekeeper/quick-guide.md) · [:octicons-link-external-16: Open the app](https://tigu-tiguay.netlify.app/)
 
 -   :material-clipboard-check-outline:{ .lg .middle } **Event Night** <span class="tt-badge planned">Guide coming</span>
 
@@ -47,7 +47,7 @@ Everything you need to run the Tigu-Tiguay trivia night: the tools, the devices,
 |---|---|---|
 | 💻 **Laptop** | Generating the slide deck, then showing it on the big screen | Host |
 | 📽️ **Projector or TV, plus an HDMI cable** | Showing the slides to the players | Host |
-| 📱 **Phone** | The Scorekeeper app, from start to finish | Scorekeeper |
+| 📱 **Phone** | The [Scorekeeper app](https://tigu-tiguay.netlify.app/), from start to finish | Scorekeeper |
 | 📱 **Any phone or laptop** | Adding questions to Master Vault | Question writers |
 | 🔌 **Chargers and an extension cord** | Keeping the laptop and the scorekeeper's phone charged | Everyone |
 
