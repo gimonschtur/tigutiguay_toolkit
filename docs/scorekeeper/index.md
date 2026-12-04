@@ -1,22 +1,5 @@
-# Scorekeeper App <span class="tt-badge planned">Guide coming</span>
+# Scorekeeper App
 
-The Scorekeeper app tracks every team's score live, on a phone or laptop. This guide will cover:
+The Scorekeeper app records every team's points and keeps a live leaderboard. It runs on a phone, with no account needed.
 
-- [ ] Install the app on a phone or open it on a laptop
-- [ ] Start a session: rounds, categories, questions, teams, and default points
-- [ ] Join a session as a viewer with the join code
-- [ ] Score a question for every team
-- [ ] Fix a past score or deduct points
-- [ ] Read the leaderboard and the score history
-- [ ] End the session
-
-```mermaid
-flowchart LR
-    start(["Open the app"]) --> choice{"Session running?"}
-    choice -->|No| create["Start a session<br/>(scorekeeper)"]
-    choice -->|No| join["Join with a code<br/>(viewer)"]
-    choice -->|Yes, on this device| home["Session home"]
-    create --> home
-    home --> score["Score questions"] --> board["Leaderboard"]
-    home --> finish["End the session"]
-```
+- [Quick guide](quick-guide.md): install the app, start a session, score questions, and end the night.

@@ -67,6 +67,8 @@ nav:
       - question-bank/index.md
       - Quick guide: question-bank/quick-guide.md
       - Categories and icons: question-bank/categories.md
-  - Scorekeeper App: scorekeeper/index.md
+  - Scorekeeper App:
+      - scorekeeper/index.md
+      - Quick guide: scorekeeper/quick-guide.md
   - Event Night: event-night/index.md
   - About this guide: about.md

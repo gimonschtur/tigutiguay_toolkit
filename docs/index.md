@@ -5,13 +5,13 @@ hide:
 
 # Tigu-Tiguay Toolkit
 
-Every tool behind the Tigu-Tiguay trivia night, in one place. Pick a tool below to learn how to use it.
+Everything you need to run the Tigu-Tiguay trivia night: the tools, the devices, and who uses what.
 
 <div class="tt-hero" markdown>
 ![Tigu-Tiguay: Borongan Trivia Night poster](assets/poster.jpg)
 </div>
 
-## Tools
+## The tools
 
 <div class="grid cards" markdown>
 
@@ -19,17 +19,17 @@ Every tool behind the Tigu-Tiguay trivia night, in one place. Pick a tool below 
 
     ---
 
-    Store questions in the Master Vault sheet, then build the whole slide deck with one click.
+    Write questions in the Master Vault sheet, then build the slide deck with one click.
 
     [:octicons-arrow-right-24: Quick guide](question-bank/quick-guide.md)
 
--   :material-scoreboard:{ .lg .middle } **Scorekeeper App** <span class="tt-badge planned">Guide coming</span>
+-   :material-scoreboard:{ .lg .middle } **Scorekeeper App** <span class="tt-badge">Ready</span>
 
     ---
 
-    Track every team's score live, on a phone or laptop.
+    Record each team's points and show the leaderboard.
 
-    [:octicons-arrow-right-24: What's planned](scorekeeper/index.md)
+    [:octicons-arrow-right-24: Quick guide](scorekeeper/quick-guide.md)
 
 -   :material-clipboard-check-outline:{ .lg .middle } **Event Night** <span class="tt-badge planned">Guide coming</span>
 
@@ -41,15 +41,47 @@ Every tool behind the Tigu-Tiguay trivia night, in one place. Pick a tool below 
 
 </div>
 
-## How the tools fit together
+## The devices
+
+| Device | Used for | Who uses it |
+|---|---|---|
+| 💻 **Laptop** | Generating the slide deck, then showing it on the big screen | Host |
+| 📽️ **Projector or TV, plus an HDMI cable** | Showing the slides to the players | Host |
+| 📱 **Phone** | The Scorekeeper app, from start to finish | Scorekeeper |
+| 📱 **Any phone or laptop** | Adding questions to Master Vault | Question writers |
+| 🔌 **Chargers and an extension cord** | Keeping the laptop and the scorekeeper's phone charged | Everyone |
+
+!!! tip "Keep the scorekeeper's phone for scoring only"
+    The scores live on that phone. Charge it fully, and use the same phone all night.
+
+## Who uses what, and when
 
 ```mermaid
 flowchart LR
-    writers(["👤 Question writers"]) -->|type questions| vault[("Master Vault<br/>Google Sheet")]
-    vault -->|Shortlisted questions| gen[["Slide Deck Generator<br/>Apps Script"]]
-    template["Slide template"] --> gen
-    gen --> deck["Slide deck<br/>on the projector"]
-    host(["👤 Host"]) --> deck
-    scorer(["👤 Scorekeeper"]) --> app["Scorekeeper app"]
-    app --> board["Live leaderboard"]
+    subgraph before["1. Before the event"]
+        direction TB
+        b1["📱💻 Write questions<br/>in Master Vault"]
+        b2["💻 Generate<br/>the slide deck"]
+        b1 --> b2
+    end
+    subgraph setup["2. Setup at the venue"]
+        direction TB
+        s1["💻📽️ Connect the laptop<br/>to the projector"]
+        s2["📱 Start a session<br/>in the Scorekeeper app"]
+    end
+    subgraph event["3. Event proper"]
+        direction TB
+        e1["💻 Host shows<br/>each question"]
+        e2["📱 Scorekeeper<br/>records the points"]
+        e3["📱 Show the<br/>leaderboard"]
+        e1 --> e2 --> e3
+    end
+    before --> setup --> event
 ```
+
+| Stage | Host 💻 | Scorekeeper 📱 |
+|---|---|---|
+| **Before the event** | Shortlist questions and [generate the deck](question-bank/quick-guide.md). | Install the [Scorekeeper app](scorekeeper/quick-guide.md#1-install-the-app). |
+| **Setup at the venue** | Connect the laptop to the projector and open the deck. | Start a session with the rounds and teams. |
+| **Event proper** | Show each question, then its answer. | Record the points after each answer, and share the leaderboard between rounds. |
+| **After the event** | Mark the questions as Used in Master Vault. | End the session to lock the final results. |
