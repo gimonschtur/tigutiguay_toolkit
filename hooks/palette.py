@@ -15,9 +15,10 @@ def on_pre_build(config):
     p = palette.load()
     css = [":root {"]
     css += [f"  --tt-{role}: {hex_color};" for role, hex_color in p.items()]
+    bar = p.get("header", p["dark"])
     css += [
-        f"  --tt-dark-light: {palette.shade(p['dark'], 0.15)};",
-        f"  --tt-dark-deep: {palette.shade(p['dark'], -0.25)};",
+        f"  --tt-header-light: {palette.shade(bar, 0.15)};",
+        f"  --tt-header-deep: {palette.shade(bar, -0.25)};",
         "}",
     ]
     out = Path(config["docs_dir"]) / "stylesheets" / "palette.css"

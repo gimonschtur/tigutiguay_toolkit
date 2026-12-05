@@ -2,16 +2,16 @@
 @import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap");
 
 [data-md-color-scheme="default"] {
-  --md-primary-fg-color: var(--tt-dark);
-  --md-primary-fg-color--light: var(--tt-dark-light);
-  --md-primary-fg-color--dark: var(--tt-dark-deep);
+  --md-primary-fg-color: var(--tt-header);
+  --md-primary-fg-color--light: var(--tt-header-light);
+  --md-primary-fg-color--dark: var(--tt-header-deep);
   --md-accent-fg-color: var(--tt-primary);
   --md-default-bg-color: var(--tt-surface);
   --md-typeset-a-color: var(--tt-primary);
 }
 
 [data-md-color-scheme="slate"] {
-  --md-primary-fg-color: var(--tt-dark);
+  --md-primary-fg-color: var(--tt-header);
   --md-accent-fg-color: var(--tt-highlight);
   --md-typeset-a-color: var(--tt-highlight);
 }

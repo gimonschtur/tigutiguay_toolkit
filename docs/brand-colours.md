@@ -12,7 +12,7 @@ flowchart LR
 ## Change a colour
 
 1. Open [`palette.json`](https://github.com/gimonschtur/tigutiguay_toolkit/edit/develop/brand/palette.json) and tap the **pencil**.
-2. Change the `hex` code of the colour you want, for example `"#253E35"` to `"#2E5D4B"`. Keep the quotes and the `#`.
+2. Change the `hex` code of the colour you want, for example `"#264C78"` to `"#2B6CB0"`. Keep the quotes and the `#`.
 3. Tap **Commit changes**. In about 2 minutes, this site, the category icons, and the infographic show the new colours.
 4. On a computer, open [Master Vault](https://docs.google.com/spreadsheets/d/1F2Z3w8WHoUXr8rO8B1LV3-CuM0YWUxc9v_GVHnQH_V4/edit) and click **⚡ Trivia 2.0 Tools › 🎨 Apply palette**. It recolours the sheet and the slide template. New decks use the new colours.
 5. Rebuild and redeploy the Scorekeeper app.
@@ -26,7 +26,8 @@ Each colour has one job. Change the colour, not the job.
 
 | Colour | Role | Where it shows |
 |---|---|---|
-| <span class="tt-swatch" style="background: var(--tt-dark)"></span> | `dark` | Text, header bars |
+| <span class="tt-swatch" style="background: var(--tt-dark)"></span> | `dark` | Text |
+| <span class="tt-swatch" style="background: var(--tt-header)"></span> | `header` | Header bars |
 | <span class="tt-swatch" style="background: var(--tt-background)"></span> | `background` | Page and slide backgrounds |
 | <span class="tt-swatch" style="background: var(--tt-surface)"></span> | `surface` | Cards and panels |
 | <span class="tt-swatch" style="background: var(--tt-primary)"></span> | `primary` | Main accent, buttons, links |
