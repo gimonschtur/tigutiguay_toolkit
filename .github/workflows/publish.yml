@@ -24,6 +24,14 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      # Redraw the icons and infographic in the colours from brand/palette.json
+      - name: Draw images from the palette
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-dejavu-core
+          mkdir -p ~/.fonts && cp brand/fonts/*.ttf ~/.fonts/ && fc-cache -f
+          python brand/scripts/icons.py
+          python brand/scripts/infographic.py
       # --strict stops the publish if a link or page is broken
       - run: mkdocs build --strict
       - uses: actions/upload-pages-artifact@v3
