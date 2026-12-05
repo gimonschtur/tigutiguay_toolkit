@@ -40,8 +40,10 @@ Every category in the **Categories** tab of Master Vault, with its code and the 
 
 ## Change an icon
 
-1. Upload a square PNG or JPG to **Trivia Media › Category Icons**.
+The built-in icons load from this site, so they follow the [brand colours](../brand-colours.md). To use your own picture instead:
+
+1. Upload a square PNG or JPG to **Trivia Media › Category Icons** in Drive.
 2. Copy its Drive link.
 3. Paste it into the category's **Icon** cell in the Categories tab.
 
-The next deck uses the new icon.
+The next deck uses the new icon. Your own pictures keep their colours when the palette changes.
