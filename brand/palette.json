@@ -6,7 +6,7 @@
   "surface":        { "hex": "#FBF6EC", "name": "Light cream",    "use": "Cards and panels" },
   "primary":        { "hex": "#E94F37", "name": "Tomato red",     "use": "Main accent, buttons, links" },
   "highlight":      { "hex": "#F2B544", "name": "Mustard",        "use": "Highlights, required columns, points" },
-  "alert":          { "hex": "#E94F37", "name": "Tomato red",     "use": "Warnings, over-budget, delete" },
+  "alert":          { "hex": "#A33727", "name": "Brick red",      "use": "Warnings, over-budget, delete" },
   "muted":          { "hex": "#5A6B80", "name": "Slate blue",     "use": "Secondary text and labels" },
   "highlightLight": { "hex": "#FCEDD0", "name": "Pale mustard",   "use": "Cells you type in (a pale tint of highlight)" },
   "border":         { "hex": "#D9DEE5", "name": "Pale slate",     "use": "Card borders and dividers (a pale tint of muted)" }
