@@ -39,3 +39,11 @@ Each colour has one job. Change the colour, not the job.
 
 !!! tip "Keep text readable"
     `dark` text must stay easy to read on `background` and `surface`. Pick a dark colour for `dark` and light ones for `background` and `surface`.
+
+## Logo
+
+The Tigo-a! bubble on tomato red, with the cream wordmark. *Tigo-a!* is the old Waray call that opens a riddle: "Guess it!"
+
+![Tigu-Tiguay logo: a cream speech bubble that says Tigo-a!, the cream Tigu-Tiguay wordmark, and a deep-blue Quiz club · Borongan tag on tomato red](assets/brand/tigo-a-lockup-tomato.png){ width="320" }
+
+The site header and browser tab use the bubble on its own, since the wordmark is too small to read there. The logo is an image, so it keeps these colours when the palette changes.

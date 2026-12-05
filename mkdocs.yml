@@ -8,8 +8,8 @@ edit_uri: edit/develop/docs/
 theme:
   name: material
   language: en
-  logo: assets/icons/general-knowledge.png
-  favicon: assets/icons/general-knowledge.png
+  logo: assets/brand/tigo-a-logo.png
+  favicon: assets/brand/tigo-a-favicon.png
   font:
     text: Manrope
     code: JetBrains Mono
