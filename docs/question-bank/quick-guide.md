@@ -129,7 +129,7 @@ flowchart LR
 
 ## Step 4: Check the deck
 
-- The cover shows the logo, event name, date, venue, and host.
+- The cover shows the logo, the Tigu-Tiguay title, the event name as a subtitle, and the date, venue, and host.
 - The overview slide lists every round with its icon.
 - Slides show the same Question IDs as Master Vault.
 - No text is cut off, and no slide still shows `{{...}}`.
