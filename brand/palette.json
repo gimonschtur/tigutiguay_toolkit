@@ -1,10 +1,10 @@
 {
   "_help": "Change any hex code below and commit. The toolkit site, icons, and infographic update on publish. Then run Trivia 2.0 Tools > Apply palette in Master Vault, and rebuild the Scorekeeper app.",
   "dark":           { "hex": "#253E35", "name": "Forest green",   "use": "Text" },
-  "header":         { "hex": "#E94F37", "name": "Tomato red",     "use": "Header bars" },
+  "header":         { "hex": "#264C78", "name": "Deep blue",      "use": "Header bars" },
   "background":     { "hex": "#F5EBD7", "name": "Warm cream",     "use": "Page and slide backgrounds" },
   "surface":        { "hex": "#FBF6EC", "name": "Light cream",    "use": "Cards and panels" },
-  "primary":        { "hex": "#264C78", "name": "Deep blue",      "use": "Main accent, buttons, links" },
+  "primary":        { "hex": "#E94F37", "name": "Tomato red",     "use": "Main accent, buttons, links" },
   "highlight":      { "hex": "#F2B544", "name": "Mustard",        "use": "Highlights, required columns, points" },
   "alert":          { "hex": "#E94F37", "name": "Tomato red",     "use": "Warnings, over-budget, delete" },
   "muted":          { "hex": "#5A6B80", "name": "Slate blue",     "use": "Secondary text and labels" },
