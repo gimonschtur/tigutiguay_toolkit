@@ -4,7 +4,7 @@ Every category in the **Categories** tab of Master Vault, with its code and the 
 
 - **Code** starts each Question ID: `SC01` is the first Science question.
 - **Round order** follows the row order in the Categories tab. Only categories with Shortlisted questions appear in a deck.
-- **New categories** get a code automatically. Without an icon, they show a teal circle with their code.
+- **New categories** get a code automatically. Without an icon, they show a circle in the `primary` colour with their code.
 
 | Icon | Category | Code | Group |
 |:-:|---|:-:|---|

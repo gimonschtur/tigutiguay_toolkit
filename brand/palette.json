@@ -1,12 +1,12 @@
 {
   "_help": "Change any hex code below and commit. The toolkit site, icons, and infographic update on publish. Then run Trivia 2.0 Tools > Apply palette in Master Vault, and rebuild the Scorekeeper app.",
-  "dark":           { "hex": "#3B2417", "name": "Espresso",    "use": "Text, header bars" },
-  "background":     { "hex": "#F1E4D0", "name": "Cream",       "use": "Page and slide backgrounds" },
-  "surface":        { "hex": "#FBF6EC", "name": "Card",        "use": "Cards and panels" },
-  "primary":        { "hex": "#1F7A72", "name": "Teal",        "use": "Main accent, buttons, links" },
-  "highlight":      { "hex": "#C98A2B", "name": "Gold",        "use": "Highlights, required columns, points" },
-  "alert":          { "hex": "#D9714E", "name": "Coral",       "use": "Warnings, over-budget, delete" },
-  "muted":          { "hex": "#8A6A4A", "name": "Muted brown", "use": "Secondary text and labels" },
-  "highlightLight": { "hex": "#FBEED2", "name": "Light gold",  "use": "Cells you type in (a pale tint of highlight)" },
-  "border":         { "hex": "#E0CCA6", "name": "Sand",        "use": "Card borders and dividers (a pale tint of muted)" }
+  "dark":           { "hex": "#264C78", "name": "Deep blue",      "use": "Text, header bars" },
+  "background":     { "hex": "#F5EBD7", "name": "Warm cream",     "use": "Page and slide backgrounds" },
+  "surface":        { "hex": "#FBF6EC", "name": "Light cream",    "use": "Cards and panels" },
+  "primary":        { "hex": "#253E35", "name": "Forest green",   "use": "Main accent, buttons, links" },
+  "highlight":      { "hex": "#F2B544", "name": "Mustard",        "use": "Highlights, required columns, points" },
+  "alert":          { "hex": "#E94F37", "name": "Tomato red",     "use": "Warnings, over-budget, delete" },
+  "muted":          { "hex": "#5A6B80", "name": "Slate blue",     "use": "Secondary text and labels" },
+  "highlightLight": { "hex": "#FCEDD0", "name": "Pale mustard",   "use": "Cells you type in (a pale tint of highlight)" },
+  "border":         { "hex": "#D9DEE5", "name": "Pale slate",     "use": "Card borders and dividers (a pale tint of muted)" }
 }
