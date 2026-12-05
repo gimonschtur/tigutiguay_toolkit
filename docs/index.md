@@ -47,12 +47,12 @@ Everything you need to run the Tigu-Tiguay trivia night: the tools, the devices,
 |---|---|---|
 | 💻 **Laptop** | Generating the slide deck, then showing it on the big screen | Host |
 | 📽️ **Projector or TV, plus an HDMI cable** | Showing the slides to the players | Host |
-| 📱 **Phone** | The [Scorekeeper app](https://tigu-tiguay.netlify.app/), from start to finish | Scorekeeper |
+| 📱📱 **2 phones** | The [Scorekeeper app](https://tigu-tiguay.netlify.app/), one per scorekeeper, from start to finish | 2 scorekeepers |
 | 📱 **Any phone or laptop** | Adding questions to Master Vault | Question writers |
-| 🔌 **Chargers and an extension cord** | Keeping the laptop and the scorekeeper's phone charged | Everyone |
+| 🔌 **Chargers and an extension cord** | Keeping the laptop and the scorekeepers' phones charged | Everyone |
 
-!!! tip "Keep the scorekeeper's phone for scoring only"
-    The scores live on that phone. Charge it fully, and use the same phone all night.
+!!! tip "Two scorekeepers, two phones"
+    Each scorekeeper keeps scores on their own phone, and they compare after every question. Charge both phones fully, and use the same phones all night.
 
 ## Who uses what, and when
 
@@ -67,21 +67,21 @@ flowchart LR
     subgraph setup["2. Setup at the venue"]
         direction TB
         s1["💻📽️ Connect the laptop<br/>to the projector"]
-        s2["📱 Start a session<br/>in the Scorekeeper app"]
+        s2["📱📱 Both scorekeepers<br/>start a session"]
     end
     subgraph event["3. Event proper"]
         direction TB
         e1["💻 Host shows<br/>each question"]
-        e2["📱 Scorekeeper<br/>records the points"]
+        e2["📱📱 Scorekeepers record<br/>and compare points"]
         e3["📱 Show the<br/>leaderboard"]
         e1 --> e2 --> e3
     end
     before --> setup --> event
 ```
 
-| Stage | Host 💻 | Scorekeeper 📱 |
+| Stage | Host 💻 | Scorekeepers 📱📱 |
 |---|---|---|
-| **Before the event** | Shortlist questions and [generate the deck](question-bank/quick-guide.md). | Install the [Scorekeeper app](scorekeeper/quick-guide.md#1-install-the-app). |
-| **Setup at the venue** | Connect the laptop to the projector and open the deck. | Start a session with the rounds and teams. |
-| **Event proper** | Show each question, then its answer. | Record the points after each answer, and share the leaderboard between rounds. |
-| **After the event** | Mark the questions as Used in Master Vault. | End the session to lock the final results. |
+| **Before the event** | Shortlist questions and [generate the deck](question-bank/quick-guide.md). | Both install the [Scorekeeper app](scorekeeper/quick-guide.md#1-install-the-app). |
+| **Setup at the venue** | Connect the laptop to the projector and open the deck. | Each starts a session with the same rounds and teams. |
+| **Event proper** | Show each question, then its answer. | Each records the points, then they compare. Share the leaderboard once both totals match. |
+| **After the event** | Mark the questions as Used in Master Vault. | Confirm the totals match, then each ends the session. |
