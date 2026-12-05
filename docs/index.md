@@ -89,5 +89,5 @@ flowchart LR
 | **After the event** | Mark the questions as Used in Master Vault. | End the session to lock the final results. |
 
 <div class="tt-hero" markdown>
-![Tigu-Tiguay: Borongan Trivia Night poster](assets/poster.jpg)
+![Tigu-Tiguay logo: a cream speech bubble that says Tigo-a!, the cream Tigu-Tiguay wordmark, and a deep-blue Quiz club · Borongan tag on tomato red](assets/brand/tigo-a-lockup-tomato.png)
 </div>
