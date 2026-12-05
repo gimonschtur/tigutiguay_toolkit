@@ -98,8 +98,9 @@ The picture appears below the question. If it fails, the slide shows **⚠️ Ch
     - **Budget (min)** is your time limit for each round. **Check** shows `OK` or `Over by X min`.
     - **Status** compares the total with the 2-hour target.
 3. Drag rows in the Categories tab to change the round order.
+4. Fill in **Event details (cover slide)** in the Categories tab: event name, date, venue, and host. A blank event name uses the Event Tag. A blank date or venue leaves that line off the cover.
 
-Edit only the light gold cells: budgets, icons, and the time settings (minutes per question, round intro, breaks, target, and start time).
+Edit only the light gold cells: budgets, icons, the time settings (minutes per question, round intro, breaks, target, and start time), and the event details.
 
 !!! check "Before you generate"
     - [ ] Only this event's questions are Shortlisted.
@@ -121,14 +122,15 @@ The deck follows this order:
 
 ```mermaid
 flowchart LR
-    overview["Overview<br/>all rounds"] --> intro["Round intro"] --> question["Question"] --> answer["Answer"]
+    cover["Cover<br/>logo and event"] --> overview["Overview<br/>all rounds"] --> intro["Round intro"] --> question["Question"] --> answer["Answer"]
     answer -->|next question| question
     answer -->|next round| intro
 ```
 
 ## Step 4: Check the deck
 
-- The first slide lists every round with its icon.
+- The cover shows the logo, event name, date, venue, and host.
+- The overview slide lists every round with its icon.
 - Slides show the same Question IDs as Master Vault.
 - No text is cut off, and no slide still shows `{{...}}`.
 - All answers are correct.
@@ -149,7 +151,7 @@ Click **Trivia 2.0 Tools › ✅ Mark Shortlisted as "Used"**, then **Yes**.
 |---|---|
 | The menu is missing | Use a computer browser, reload, and wait a few seconds. |
 | "No Questions Found" | Set Status to Shortlisted for at least one row. |
-| "Template Error" | Restore the 4 template slides. Delete the unfinished deck. |
+| "Template Error" | Restore the 5 template slides. Delete the unfinished deck. |
 | "Generation Failed" | Read the message. Check you can edit the template and the output folder, then try again. |
 | A category appears as two rounds | Fix the spelling in Master Vault, then delete the extra row in the Categories tab. |
 | A card shows a 2-letter circle instead of an icon | Paste a working Drive picture link in that category's **Icon** cell. |
@@ -157,7 +159,7 @@ Click **Trivia 2.0 Tools › ✅ Mark Shortlisted as "Used"**, then **Yes**.
 
 ## Rules for the template
 
-- Keep 4 slides in this order: Category Intro, Question, Answer Reveal, Category Overview.
+- Keep 5 slides in this order: Category Intro, Question, Answer Reveal, Category Overview, Cover. The cover is last in the template but first in each deck.
 - You may change colors, fonts, and positions.
 - Keep each placeholder spelled exactly as shown:
 
@@ -167,6 +169,7 @@ Click **Trivia 2.0 Tools › ✅ Mark Shortlisted as "Used"**, then **Yes**.
 | 2. Question | `{{Q_NUM}}`, `{{CATEGORY}}`, `{{POINTS}}`, `{{QUESTION}}`, `{{MEDIA_NOTE}}` |
 | 3. Answer Reveal | `{{Q_NUM}}`, `{{CATEGORY}}`, `{{QUESTION}}`, `{{ANSWER}}`, `{{POINTS}}` |
 | 4. Category Overview | None. The script adds the cards. |
+| 5. Cover | `{{EVENT_NAME}}`, `{{EVENT_DATE}}`, `{{VENUE}}`, `{{HOST}}` |
 
 !!! danger "Do not change"
     The script lives under **Extensions › Apps Script**. If you replace the template or the output folder, update `TEMPLATE_PRESENTATION_ID` or `OUTPUT_FOLDER_ID` near the top of the script, then save.
