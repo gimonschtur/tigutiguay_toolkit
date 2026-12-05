@@ -7,9 +7,7 @@ hide:
 
 Everything you need to run the Tigu-Tiguay trivia night: the tools, the devices, and who uses what.
 
-<div class="tt-hero" markdown>
-![Tigu-Tiguay: Borongan Trivia Night poster](assets/poster.jpg)
-</div>
+![Tigu-Tiguay Toolkit at a glance: Question Bank & Slides, Scorekeeper App, and Event Night](assets/toolkit-at-a-glance.png)
 
 ## The tools
 
@@ -47,12 +45,16 @@ Everything you need to run the Tigu-Tiguay trivia night: the tools, the devices,
 |---|---|---|
 | 💻 **Laptop** | Generating the slide deck, then showing it on the big screen | Host |
 | 📽️ **Projector or TV, plus an HDMI cable** | Showing the slides to the players | Host |
-| 📱📱 **2 phones** | The [Scorekeeper app](https://tigu-tiguay.netlify.app/), one per scorekeeper, from start to finish | 2 scorekeepers |
+| 📱 **Phone** | The [Scorekeeper app](https://tigu-tiguay.netlify.app/), from start to finish | Scorekeeper |
+| 📱 **Second phone** *(optional)* | A second copy of the Scorekeeper app, to double-check scores | Second scorekeeper |
 | 📱 **Any phone or laptop** | Adding questions to Master Vault | Question writers |
-| 🔌 **Chargers and an extension cord** | Keeping the laptop and the scorekeepers' phones charged | Everyone |
+| 🔌 **Chargers and an extension cord** | Keeping the laptop and the scorekeeper's phone charged | Everyone |
 
-!!! tip "Two scorekeepers, two phones"
-    Each scorekeeper keeps scores on their own phone, and they compare after every question. Charge both phones fully, and use the same phones all night.
+!!! tip "Keep the scorekeeper's phone for scoring"
+    The scores live on that phone. Charge it fully, and use the same phone all night.
+
+!!! info "Optional: a second scorekeeper"
+    For extra accuracy, a second scorekeeper can run the app on a second phone and compare scores after each question. Both phones need the same categories, number of questions, and point settings. See [the quick guide](scorekeeper/quick-guide.md#optional-a-second-scorekeeper).
 
 ## Who uses what, and when
 
@@ -67,21 +69,25 @@ flowchart LR
     subgraph setup["2. Setup at the venue"]
         direction TB
         s1["💻📽️ Connect the laptop<br/>to the projector"]
-        s2["📱📱 Both scorekeepers<br/>start a session"]
+        s2["📱 Start a session<br/>in the Scorekeeper app"]
     end
     subgraph event["3. Event proper"]
         direction TB
         e1["💻 Host shows<br/>each question"]
-        e2["📱📱 Scorekeepers record<br/>and compare points"]
+        e2["📱 Scorekeeper<br/>records the points"]
         e3["📱 Show the<br/>leaderboard"]
         e1 --> e2 --> e3
     end
     before --> setup --> event
 ```
 
-| Stage | Host 💻 | Scorekeepers 📱📱 |
+| Stage | Host 💻 | Scorekeeper 📱 |
 |---|---|---|
-| **Before the event** | Shortlist questions and [generate the deck](question-bank/quick-guide.md). | Both install the [Scorekeeper app](scorekeeper/quick-guide.md#1-install-the-app). |
-| **Setup at the venue** | Connect the laptop to the projector and open the deck. | Each starts a session with the same rounds and teams. |
-| **Event proper** | Show each question, then its answer. | Each records the points, then they compare. Share the leaderboard once both totals match. |
-| **After the event** | Mark the questions as Used in Master Vault. | Confirm the totals match, then each ends the session. |
+| **Before the event** | Shortlist questions and [generate the deck](question-bank/quick-guide.md). | Install the [Scorekeeper app](scorekeeper/quick-guide.md#1-install-the-app). |
+| **Setup at the venue** | Connect the laptop to the projector and open the deck. | Start a session with the rounds and teams. |
+| **Event proper** | Show each question, then its answer. | Record the points after each answer, and share the leaderboard between rounds. |
+| **After the event** | Mark the questions as Used in Master Vault. | End the session to lock the final results. |
+
+<div class="tt-hero" markdown>
+![Tigu-Tiguay: Borongan Trivia Night poster](assets/poster.jpg)
+</div>
